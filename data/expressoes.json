@@ -1,0 +1,86 @@
+[
+  {
+    "expressao": "sem sombra de dúvidas",
+    "categoria": "Clichê / expressão desgastada",
+    "observacao": "Pode ser substituída por uma forma mais direta, conforme o contexto.",
+    "alternativas": {
+      "academico": "certamente",
+      "objetivo": "certamente",
+      "literario": "com absoluta convicção",
+      "jornalistico": "segundo os dados disponíveis",
+      "poetico": "sem qualquer hesitação"
+    }
+  },
+  {
+    "expressao": "dar o pontapé inicial",
+    "categoria": "Clichê",
+    "observacao": "Imagem muito recorrente; pode ser trocada por um verbo mais preciso.",
+    "alternativas": {
+      "academico": "iniciar",
+      "objetivo": "começar",
+      "literario": "abrir caminho",
+      "jornalistico": "iniciar os trabalhos",
+      "poetico": "desencadear o primeiro movimento"
+    }
+  },
+  {
+    "expressao": "é de suma importância",
+    "categoria": "Grandiloquência / excesso formal",
+    "observacao": "Pode soar enfático ou cerimonioso quando a situação pede simplicidade.",
+    "alternativas": {
+      "academico": "é fundamental",
+      "objetivo": "é importante",
+      "literario": "assume especial relevância",
+      "jornalistico": "é decisivo",
+      "poetico": "ocupa lugar central"
+    }
+  },
+  {
+    "expressao": "na verdade",
+    "categoria": "Muleta linguística (dependente do contexto)",
+    "observacao": "Nem sempre é um vício; verifique se a expressão acrescenta contraste ou correção.",
+    "alternativas": {
+      "academico": "de fato",
+      "objetivo": "",
+      "literario": "em essência",
+      "jornalistico": "de fato",
+      "poetico": "no fundo"
+    }
+  },
+  {
+    "expressao": "subir para cima",
+    "categoria": "Pleonasmo vicioso (em sentido literal)",
+    "observacao": "A redundância pode ser eliminada quando não houver intenção expressiva.",
+    "alternativas": {
+      "academico": "subir",
+      "objetivo": "subir",
+      "literario": "ascender",
+      "jornalistico": "subir",
+      "poetico": "elevar-se"
+    }
+  },
+  {
+    "expressao": "hoje em dia",
+    "categoria": "Expressão genérica (dependente do contexto)",
+    "observacao": "Pode ser mantida; às vezes uma referência temporal mais precisa melhora a frase.",
+    "alternativas": {
+      "academico": "na contemporaneidade",
+      "objetivo": "atualmente",
+      "literario": "nestes tempos",
+      "jornalistico": "atualmente",
+      "poetico": "no tempo presente"
+    }
+  },
+  {
+    "expressao": "muito bom",
+    "categoria": "Adjetivação genérica",
+    "observacao": "Considere nomear a qualidade específica: eficiente, útil, consistente, agradável etc.",
+    "alternativas": {
+      "academico": "consistente",
+      "objetivo": "positivo",
+      "literario": "marcante",
+      "jornalistico": "bem-sucedido",
+      "poetico": "luminoso"
+    }
+  }
+]

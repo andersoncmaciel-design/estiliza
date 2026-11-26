@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap');
+
+:root {
+  --fundo: #f5f4f0;
+  --cartao: #fffefa;
+  --texto: #252a35;
+  --suave: #687080;
+  --linha: #e5e2da;
+  --azul: #315b87;
+  --azul-escuro: #244565;
+  --verde: #34765b;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--fundo); color: var(--texto); font-family: "DM Sans", sans-serif; line-height: 1.6; }
+.topo { max-width: 1050px; margin: auto; padding: 25px 24px; display: flex; align-items: baseline; gap: 18px; border-bottom: 1px solid var(--linha); }
+.marca { color: var(--texto); text-decoration: none; font-weight: 700; letter-spacing: .12em; font-size: 1.15rem; }
+.marca span { color: var(--azul); }
+.submarca { color: var(--suave); font-size: .88rem; }
+.container { max-width: 850px; margin: auto; padding: 30px 24px 60px; }
+.intro { padding: 38px 0 28px; max-width: 690px; }
+.sobretitulo { color: var(--azul); font-size: .7rem; font-weight: 700; letter-spacing: .16em; margin: 0 0 9px; }
+h1, h2, p { margin-top: 0; }
+h1 { font-family: "Playfair Display", Georgia, serif; font-size: clamp(2.2rem, 6vw, 3.7rem); line-height: 1.12; margin-bottom: 16px; }
+h1 em { color: var(--azul); }
+.intro > p:last-child { color: var(--suave); max-width: 580px; font-size: 1.04rem; }
+.painel, .resultado { background: var(--cartao); border: 1px solid var(--linha); border-radius: 16px; padding: 24px; margin: 18px 0; box-shadow: 0 5px 20px #24242408; }
+label { display: block; font-weight: 700; margin-bottom: 10px; }
+textarea { display: block; width: 100%; resize: vertical; border: 1px solid #d8d6cf; border-radius: 10px; padding: 14px; font: inherit; color: var(--texto); background: #fff; min-height: 112px; }
+textarea:focus { outline: 2px solid #9bb4ce; border-color: var(--azul); }
+.acoes { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 15px; }
+.botao { border: 0; border-radius: 9px; padding: 10px 15px; font: inherit; font-weight: 600; cursor: pointer; transition: .15s ease; }
+.botao:hover, .estilo:hover { transform: translateY(-1px); }
+.principal { background: var(--verde); color: white; }
+.secundario { background: var(--azul); color: white; }
+.discreto { background: #eeede8; color: var(--texto); }
+.titulo-linha { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h2 { font-family: "Playfair Display", Georgia, serif; font-size: 1.55rem; margin-bottom: 14px; }
+.estilos { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+.estilo { text-align: left; border: 1px solid var(--linha); background: #fff; border-radius: 11px; padding: 14px; cursor: pointer; color: var(--texto); transition: .15s ease; }
+.estilo strong, .estilo span { display: block; }
+.estilo strong { color: var(--azul-escuro); margin-bottom: 4px; }
+.estilo span { color: var(--suave); font-size: .83rem; line-height: 1.4; }
+.ajuda, .nota { color: var(--suave); font-size: .82rem; margin: 14px 0 0; }
+.diagnostico-item { border-top: 1px solid var(--linha); padding: 13px 0; }
+.diagnostico-item strong { display: block; }
+.diagnostico-item small { color: var(--azul); }
+.diagnostico-item p { color: var(--suave); font-size: .9rem; margin: 5px 0; }
+.alternativas { font-size: .88rem; }
+.texto-versao { font-family: "Playfair Display", Georgia, serif; font-size: 1.35rem; line-height: 1.5; padding: 12px 0; overflow-wrap: anywhere; }
+.etiqueta { background: #e9eff5; color: var(--azul-escuro); padding: 5px 10px; border-radius: 30px; font-size: .78rem; font-weight: 700; }
+.versao-historico { border-top: 1px solid var(--linha); padding: 13px 0; }
+.versao-historico small { color: var(--suave); }
+.versao-historico p { margin: 5px 0 0; }
+.vazio { color: var(--suave); font-size: .9rem; }
+.escondido { display: none; }
+footer { text-align: center; color: var(--suave); font-size: .8rem; padding: 30px 0 0; }
+@media (max-width: 560px) {
+  .topo { display: block; }
+  .submarca { display: block; margin-top: 3px; }
+  .container { padding-inline: 15px; }
+  .painel, .resultado { padding: 18px; }
+  .titulo-linha { align-items: flex-start; flex-direction: column; }
+}
