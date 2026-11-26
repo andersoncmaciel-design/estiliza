@@ -1,86 +1,848 @@
 [
-  {
-    "expressao": "sem sombra de dúvidas",
-    "categoria": "Clichê / expressão desgastada",
-    "observacao": "Pode ser substituída por uma forma mais direta, conforme o contexto.",
-    "alternativas": {
-      "academico": "certamente",
-      "objetivo": "certamente",
-      "literario": "com absoluta convicção",
-      "jornalistico": "segundo os dados disponíveis",
-      "poetico": "sem qualquer hesitação"
+    {
+        "expressao": "sem sombra de dúvidas",
+        "categoria": "Clichê / expressão desgastada",
+        "observacao": "Pode ser substituída por uma forma mais direta, conforme o contexto.",
+        "alternativas": {"academico": "certamente", "objetivo": "certamente", "literario": "com absoluta convicção", "jornalistico": "segundo as evidências", "poetico": "sem qualquer hesitação"}
+    },
+    {
+        "expressao": "dar o pontapé inicial",
+        "categoria": "Clichê",
+        "observacao": "Imagem muito recorrente; um verbo mais preciso pode tornar a frase mais clara.",
+        "alternativas": {"academico": "iniciar", "objetivo": "começar", "literario": "abrir caminho", "jornalistico": "iniciar os trabalhos", "poetico": "desencadear o primeiro movimento"}
+    },
+    {
+        "expressao": "é de suma importância",
+        "categoria": "Grandiloquência / excesso formal",
+        "observacao": "Pode soar enfático ou cerimonioso quando a situação pede simplicidade.",
+        "alternativas": {"academico": "é fundamental", "objetivo": "é importante", "literario": "assume especial relevância", "jornalistico": "é decisivo", "poetico": "ocupa lugar central"}
+    },
+    {
+        "expressao": "na verdade",
+        "categoria": "Muleta linguística (dependente do contexto)",
+        "observacao": "Nem sempre é um vício; verifique se acrescenta contraste, correção ou esclarecimento.",
+        "alternativas": {"academico": "de fato", "objetivo": "", "literario": "em essência", "jornalistico": "de fato", "poetico": "no fundo"}
+    },
+    {
+        "expressao": "subir para cima",
+        "categoria": "Pleonasmo / redundância (em sentido literal)",
+        "observacao": "A redundância pode ser eliminada quando não houver intenção expressiva.",
+        "alternativas": {"academico": "subir", "objetivo": "subir", "literario": "ascender", "jornalistico": "subir", "poetico": "elevar-se"}
+    },
+    {
+        "expressao": "hoje em dia",
+        "categoria": "Expressão genérica (dependente do contexto)",
+        "observacao": "Pode ser mantida; uma referência temporal mais precisa pode melhorar a frase.",
+        "alternativas": {"academico": "atualmente", "objetivo": "hoje", "literario": "nestes tempos", "jornalistico": "atualmente", "poetico": "no tempo presente"}
+    },
+    {
+        "expressao": "muito bom",
+        "categoria": "Adjetivação genérica",
+        "observacao": "Considere nomear a qualidade específica: eficiente, útil, consistente, agradável, entre outras.",
+        "alternativas": {"academico": "consistente", "objetivo": "positivo", "literario": "marcante", "jornalistico": "bem avaliado", "poetico": "luminoso"}
+    },
+    {
+        "expressao": "descer para baixo",
+        "categoria": "Pleonasmo / redundância (em sentido literal)",
+        "observacao": "Em sentido literal, o verbo descer já indica movimento para baixo.",
+        "alternativas": {"academico": "descer", "objetivo": "descer", "literario": "precipitar-se", "jornalistico": "descer", "poetico": "seguir em direção ao chão"}
+    },
+    {
+        "expressao": "entrar para dentro",
+        "categoria": "Pleonasmo / redundância (em sentido literal)",
+        "observacao": "Em geral, entrar já indica movimento para o interior; avalie se há intenção expressiva.",
+        "alternativas": {"academico": "entrar", "objetivo": "entrar", "literario": "adentrar", "jornalistico": "entrar", "poetico": "atravessar o limiar"}
+    },
+    {
+        "expressao": "sair para fora",
+        "categoria": "Pleonasmo / redundância (em sentido literal)",
+        "observacao": "Em geral, sair já indica movimento para o exterior.",
+        "alternativas": {"academico": "sair", "objetivo": "sair", "literario": "retirar-se", "jornalistico": "sair", "poetico": "ganhar o lado de fora"}
+    },
+    {
+        "expressao": "repetir novamente",
+        "categoria": "Pleonasmo / redundância",
+        "observacao": "Novamente costuma ser dispensável, pois repetir já expressa a ideia de fazer outra vez.",
+        "alternativas": {"academico": "repetir", "objetivo": "repetir", "literario": "retomar", "jornalistico": "repetir", "poetico": "fazer ecoar outra vez"}
+    },
+    {
+        "expressao": "elo de ligação",
+        "categoria": "Pleonasmo / redundância",
+        "observacao": "Elo já designa elemento de ligação ou conexão.",
+        "alternativas": {"academico": "elo", "objetivo": "ligação", "literario": "vínculo", "jornalistico": "conexão", "poetico": "laço"}
+    },
+    {
+        "expressao": "consenso geral",
+        "categoria": "Pleonasmo / redundância (dependente do contexto)",
+        "observacao": "Consenso já pressupõe concordância; geral pode ser redundante, mas pode ter função de ênfase.",
+        "alternativas": {"academico": "consenso", "objetivo": "acordo", "literario": "concordância coletiva", "jornalistico": "acordo entre os participantes", "poetico": "uma só voz"}
+    },
+    {
+        "expressao": "planejamento antecipado",
+        "categoria": "Pleonasmo / redundância (dependente do contexto)",
+        "observacao": "Planejar normalmente envolve preparação prévia; mantenha antecipado apenas se houver contraste relevante.",
+        "alternativas": {"academico": "planejamento prévio", "objetivo": "planejamento", "literario": "preparação cuidadosa", "jornalistico": "planejamento", "poetico": "preparar o caminho"}
+    },
+    {
+        "expressao": "conviver junto",
+        "categoria": "Pleonasmo / redundância (dependente do contexto)",
+        "observacao": "Conviver já envolve viver com outros; junto pode ser dispensável.",
+        "alternativas": {"academico": "conviver", "objetivo": "viver em conjunto", "literario": "compartilhar a existência", "jornalistico": "viver em comunidade", "poetico": "partilhar o mesmo espaço"}
+    },
+    {
+        "expressao": "há muitos anos atrás",
+        "categoria": "Pleonasmo / redundância",
+        "observacao": "O verbo haver, com sentido de tempo decorrido, já situa o fato no passado.",
+        "alternativas": {"academico": "há muitos anos", "objetivo": "há anos", "literario": "muitos anos antes", "jornalistico": "há vários anos", "poetico": "em um passado distante"}
+    },
+    {
+        "expressao": "nos dias de hoje",
+        "categoria": "Clichê / expressão genérica",
+        "observacao": "Pode ser substituída por uma indicação temporal mais curta ou específica.",
+        "alternativas": {"academico": "na atualidade", "objetivo": "hoje", "literario": "nestes tempos", "jornalistico": "atualmente", "poetico": "neste tempo"}
+    },
+    {
+        "expressao": "fechar com chave de ouro",
+        "categoria": "Clichê",
+        "observacao": "Imagem muito conhecida; uma descrição concreta do encerramento pode ser mais expressiva.",
+        "alternativas": {"academico": "concluir de modo expressivo", "objetivo": "encerrar bem", "literario": "dar um desfecho memorável", "jornalistico": "encerrar em destaque", "poetico": "terminar em brilho"}
+    },
+    {
+        "expressao": "uma luz no fim do túnel",
+        "categoria": "Clichê / metáfora desgastada",
+        "observacao": "A metáfora é compreensível, mas bastante recorrente; considere uma imagem mais particular.",
+        "alternativas": {"academico": "uma perspectiva favorável", "objetivo": "uma possibilidade de solução", "literario": "um sinal de esperança", "jornalistico": "uma perspectiva de melhora", "poetico": "um clarão entre as sombras"}
+    },
+    {
+        "expressao": "fazer a diferença",
+        "categoria": "Clichê / expressão vaga",
+        "observacao": "Quando possível, explique qual efeito concreto é produzido.",
+        "alternativas": {"academico": "produzir um efeito relevante", "objetivo": "mudar o resultado", "literario": "alterar o curso dos acontecimentos", "jornalistico": "ter impacto", "poetico": "mudar o desenho do mundo"}
+    },
+    {
+        "expressao": "sair da zona de conforto",
+        "categoria": "Clichê",
+        "observacao": "A expressão pode ser substituída pela ação específica que se pretende descrever.",
+        "alternativas": {"academico": "assumir novos desafios", "objetivo": "experimentar algo novo", "literario": "romper hábitos conhecidos", "jornalistico": "buscar novos caminhos", "poetico": "atravessar as próprias fronteiras"}
+    },
+    {
+        "expressao": "virar a página",
+        "categoria": "Clichê / metáfora recorrente",
+        "observacao": "Pode ser mantida em tom figurado; uma formulação específica pode evitar o lugar-comum.",
+        "alternativas": {"academico": "iniciar uma nova etapa", "objetivo": "seguir em frente", "literario": "deixar o passado para trás", "jornalistico": "começar um novo ciclo", "poetico": "abrir um novo capítulo"}
+    },
+    {
+        "expressao": "mister se faz",
+        "categoria": "Rebuscamento / formalismo",
+        "observacao": "Construção formal que pode soar artificial em textos que pedem clareza direta.",
+        "alternativas": {"academico": "faz-se necessário", "objetivo": "é necessário", "literario": "torna-se indispensável", "jornalistico": "é preciso", "poetico": "o momento exige"}
+    },
+    {
+        "expressao": "cumpre salientar",
+        "categoria": "Rebuscamento / fórmula acadêmica",
+        "observacao": "Pode funcionar em registro formal, mas o uso repetido torna o texto previsível.",
+        "alternativas": {"academico": "cabe destacar", "objetivo": "vale destacar", "literario": "merece atenção", "jornalistico": "é importante destacar", "poetico": "convém trazer à luz"}
+    },
+    {
+        "expressao": "hodiernamente",
+        "categoria": "Rebuscamento lexical",
+        "observacao": "É uma palavra legítima, mas atualmente pode parecer excessivamente rebuscada em muitos contextos.",
+        "alternativas": {"academico": "na atualidade", "objetivo": "hoje", "literario": "nestes tempos", "jornalistico": "atualmente", "poetico": "no presente"}
+    },
+    {
+        "expressao": "sobremaneira",
+        "categoria": "Rebuscamento lexical",
+        "observacao": "Pode ser substituída por um intensificador mais simples, conforme a frase.",
+        "alternativas": {"academico": "consideravelmente", "objetivo": "muito", "literario": "de modo intenso", "jornalistico": "de forma significativa", "poetico": "em grande medida"}
+    },
+    {
+        "expressao": "destarte",
+        "categoria": "Rebuscamento / conectivo formal",
+        "observacao": "Conectivo legítimo, mas pode ser trocado por uma ligação mais direta entre as ideias.",
+        "alternativas": {"academico": "desse modo", "objetivo": "assim", "literario": "por esse caminho", "jornalistico": "com isso", "poetico": "e assim"}
+    },
+    {
+        "expressao": "outrossim",
+        "categoria": "Rebuscamento / conectivo formal",
+        "observacao": "Pode ser adequado em textos formais; evite repeti-lo como fórmula automática.",
+        "alternativas": {"academico": "além disso", "objetivo": "também", "literario": "de igual maneira", "jornalistico": "além disso", "poetico": "e ainda"}
+    },
+    {
+        "expressao": "a nível de",
+        "categoria": "Uso impreciso / expressão a revisar",
+        "observacao": "Muitas vezes é usada sem necessidade ou no lugar de uma preposição mais precisa. O contexto determina a substituição.",
+        "alternativas": {"academico": "no âmbito de", "objetivo": "em", "literario": "no campo de", "jornalistico": "na área de", "poetico": "no universo de"}
+    },
+    {
+        "expressao": "tipo assim",
+        "categoria": "Marcador conversacional / informalidade",
+        "observacao": "Pode ser natural na fala; em textos formais, verifique se introduz exemplo ou apenas preenche uma pausa.",
+        "alternativas": {"academico": "por exemplo", "objetivo": "", "literario": "como se", "jornalistico": "a exemplo de", "poetico": "como quem diz"}
+    },
+    {
+        "expressao": "meio que",
+        "categoria": "Muleta linguística / imprecisão",
+        "observacao": "Pode indicar aproximação ou atenuação; se não houver esse sentido, prefira uma formulação precisa.",
+        "alternativas": {"academico": "de certo modo", "objetivo": "", "literario": "como que", "jornalistico": "em certa medida", "poetico": "quase"}
+    },
+    {
+        "expressao": "coisa e tal",
+        "categoria": "Vagueza / informalidade",
+        "observacao": "A expressão deixa o referente impreciso; nomeie os elementos quando forem relevantes.",
+        "alternativas": {"academico": "entre outros elementos", "objetivo": "e outros itens", "literario": "e tudo o mais", "jornalistico": "entre outros aspectos", "poetico": "e tantas outras coisas"}
+    },
+    {
+        "expressao": "entendeu",
+        "categoria": "Marcador conversacional (dependente do contexto)",
+        "observacao": "Na conversa, pode verificar a compreensão; em excesso, pode interromper o fluxo ou soar impositivo.",
+        "alternativas": {"academico": "a ideia é essa", "objetivo": "ficou claro", "literario": "percebe-se a ideia", "jornalistico": "em outras palavras", "poetico": "captou o sentido"}
+    },
+    {
+        "expressao": "literalmente",
+        "categoria": "Intensificador usado de modo impreciso",
+        "observacao": "Use quando o sentido for realmente literal; como intensificador, pode gerar contradição.",
+        "alternativas": {"academico": "efetivamente", "objetivo": "de fato", "literario": "em sentido estrito", "jornalistico": "na prática", "poetico": "por inteiro"}
+    },
+    {
+        "expressao": "basicamente",
+        "categoria": "Muleta linguística (dependente do contexto)",
+        "observacao": "Pode resumir uma explicação, mas o uso repetitivo enfraquece a precisão.",
+        "alternativas": {"academico": "em síntese", "objetivo": "em resumo", "literario": "em essência", "jornalistico": "em linhas gerais", "poetico": "no essencial"}
+    },
+    {
+        "expressao": "de certa forma",
+        "categoria": "Atenuador / expressão vaga",
+        "observacao": "Pode expressar ressalva, mas convém explicar em que sentido a afirmação é válida.",
+        "alternativas": {"academico": "sob determinado aspecto", "objetivo": "em parte", "literario": "por um ângulo", "jornalistico": "em alguns aspectos", "poetico": "por um caminho"}
+    },
+    {
+        "expressao": "em termos de",
+        "categoria": "Expressão genérica (dependente do contexto)",
+        "observacao": "Pode ser útil para delimitar um aspecto; em excesso, substitui relações mais específicas.",
+        "alternativas": {"academico": "quanto a", "objetivo": "sobre", "literario": "no campo de", "jornalistico": "no que diz respeito a", "poetico": "sob o aspecto de"}
+    },
+    {
+        "expressao": "devido ao fato de que",
+        "categoria": "Circunlóquio / excesso de palavras",
+        "observacao": "Frequentemente pode ser reduzida a porque, pois ou devido a.",
+        "alternativas": {"academico": "uma vez que", "objetivo": "porque", "literario": "já que", "jornalistico": "porque", "poetico": "pois"}
+    },
+    {
+        "expressao": "com o objetivo de",
+        "categoria": "Circunlóquio (dependente do contexto)",
+        "observacao": "Pode ser substituída por para quando a concisão for desejável.",
+        "alternativas": {"academico": "com a finalidade de", "objetivo": "para", "literario": "a fim de", "jornalistico": "para", "poetico": "em busca de"}
+    },
+    {
+        "expressao": "no sentido de",
+        "categoria": "Expressão vaga (dependente do contexto)",
+        "observacao": "Especifique se indica finalidade, significado, direção ou intenção.",
+        "alternativas": {"academico": "com vistas a", "objetivo": "para", "literario": "com a intenção de", "jornalistico": "com a finalidade de", "poetico": "em direção a"}
+    },
+    {
+        "expressao": "é importante ressaltar",
+        "categoria": "Fórmula retórica recorrente",
+        "observacao": "Pode ser útil para hierarquizar ideias, mas perde força quando aparece repetidamente.",
+        "alternativas": {"academico": "destaca-se", "objetivo": "vale lembrar", "literario": "merece atenção", "jornalistico": "cabe destacar", "poetico": "convém iluminar"}
+    },
+    {
+        "expressao": "vale destacar",
+        "categoria": "Fórmula retórica recorrente",
+        "observacao": "Use quando houver de fato um aspecto relevante a destacar; evite como abertura automática.",
+        "alternativas": {"academico": "convém destacar", "objetivo": "destaca-se", "literario": "merece atenção", "jornalistico": "é relevante notar", "poetico": "sobressai"}
+    },
+    {
+        "expressao": "diante do exposto",
+        "categoria": "Fórmula de encerramento",
+        "observacao": "É adequada em alguns textos formais, mas pode ser substituída por uma conclusão mais específica.",
+        "alternativas": {"academico": "com base nessa análise", "objetivo": "por isso", "literario": "após esse percurso", "jornalistico": "assim", "poetico": "depois de tudo isso"}
+    },
+    {
+        "expressao": "em última análise",
+        "categoria": "Conectivo / fórmula argumentativa",
+        "observacao": "Pode indicar síntese final; verifique se a frase realmente apresenta uma conclusão.",
+        "alternativas": {"academico": "em síntese", "objetivo": "no fim", "literario": "ao considerar o conjunto", "jornalistico": "em resumo", "poetico": "no balanço final"}
+    },
+    {
+        "expressao": "por outro lado",
+        "categoria": "Conectivo (dependente do contexto)",
+        "observacao": "É útil para apresentar contraste; o problema surge quando não há uma oposição real.",
+        "alternativas": {"academico": "em contrapartida", "objetivo": "já", "literario": "sob outra perspectiva", "jornalistico": "em sentido oposto", "poetico": "de outro ângulo"}
+    },
+    {
+        "expressao": "a grande maioria",
+        "categoria": "Intensificação / possível redundância",
+        "observacao": "Maioria já indica a maior parte; grande pode ser dispensável, salvo quando se quer enfatizar a proporção.",
+        "alternativas": {"academico": "a maioria", "objetivo": "a maior parte", "literario": "quase todos", "jornalistico": "a maioria", "poetico": "quase a totalidade"}
+    },
+    {
+        "expressao": "pequenos detalhes",
+        "categoria": "Possível redundância",
+        "observacao": "Detalhe pode ser pequeno por definição em alguns contextos; avalie se pequeno acrescenta informação.",
+        "alternativas": {"academico": "detalhes", "objetivo": "pormenores", "literario": "minúcias", "jornalistico": "aspectos específicos", "poetico": "pequenas nuances"}
+    },
+    {
+        "expressao": "surpresa inesperada",
+        "categoria": "Pleonasmo / redundância",
+        "observacao": "Surpresa normalmente envolve algo não previsto; inesperada pode ser dispensável.",
+        "alternativas": {"academico": "surpresa", "objetivo": "novidade", "literario": "acontecimento imprevisto", "jornalistico": "fato inesperado", "poetico": "o imprevisto"}
+    },
+    {
+        "expressao": "planejar previamente",
+        "categoria": "Pleonasmo / redundância",
+        "observacao": "Planejar já se refere a preparar algo antes de sua execução.",
+        "alternativas": {"academico": "planejar", "objetivo": "organizar", "literario": "preparar", "jornalistico": "definir o plano", "poetico": "traçar o caminho"}
+    },
+    {
+        "expressao": "acabamento final",
+        "categoria": "Possível redundância",
+        "observacao": "Final pode ser dispensável se acabamento já designar a etapa de conclusão.",
+        "alternativas": {"academico": "acabamento", "objetivo": "conclusão", "literario": "toque de encerramento", "jornalistico": "etapa de acabamento", "poetico": "último toque"}
+    },
+    {
+        "expressao": "certeza absoluta",
+        "categoria": "Intensificação / possível redundância",
+        "observacao": "Pode ser ênfase intencional; em argumentação, é melhor apresentar evidências do que intensificar a certeza.",
+        "alternativas": {"academico": "alta confiança", "objetivo": "certeza", "literario": "convicção plena", "jornalistico": "convicção", "poetico": "convicção inabalável"}
+    },
+    {
+        "expressao": "totalmente completo",
+        "categoria": "Pleonasmo / redundância",
+        "observacao": "Completo já indica integralidade; totalmente pode ser dispensável.",
+        "alternativas": {"academico": "completo", "objetivo": "completo", "literario": "íntegro", "jornalistico": "concluído", "poetico": "inteiro"}
+    },
+    {
+        "expressao": "em sua essência mais profunda",
+        "categoria": "Grandiloquência / intensificação",
+        "observacao": "A sequência pode acumular intensificadores sem acrescentar precisão.",
+        "alternativas": {"academico": "em sua essência", "objetivo": "no essencial", "literario": "em seu núcleo", "jornalistico": "em sua base", "poetico": "no centro de sua natureza"}
+    },
+    {
+        "expressao": "de extrema relevância",
+        "categoria": "Grandiloquência / intensificação",
+        "observacao": "Pode ser adequada quando a relevância é realmente excepcional; caso contrário, prefira uma medida mais precisa.",
+        "alternativas": {"academico": "de grande relevância", "objetivo": "muito relevante", "literario": "de particular importância", "jornalistico": "relevante", "poetico": "de peso singular"}
+    },
+    {
+        "expressao": "absolutamente imprescindível",
+        "categoria": "Grandiloquência / intensificação",
+        "observacao": "Imprescindível já expressa necessidade forte; absolutamente pode ser redundante.",
+        "alternativas": {"academico": "imprescindível", "objetivo": "necessário", "literario": "indispensável", "jornalistico": "essencial", "poetico": "impossível de dispensar"}
+    },
+    {
+        "expressao": "não obteve êxito",
+        "categoria": "Eufemismo (dependente do contexto)",
+        "observacao": "Pode suavizar uma informação negativa; avalie se a suavização é adequada ou se oculta o fato.",
+        "alternativas": {"academico": "não alcançou o resultado esperado", "objetivo": "falhou", "literario": "viu frustrada sua tentativa", "jornalistico": "não conseguiu", "poetico": "não chegou ao destino desejado"}
+    },
+    {
+        "expressao": "faltou com a verdade",
+        "categoria": "Eufemismo (dependente do contexto)",
+        "observacao": "Suaviza a acusação de mentira; escolha conforme a precisão e o tom pretendidos.",
+        "alternativas": {"academico": "apresentou informação falsa", "objetivo": "mentiu", "literario": "distorceu os fatos", "jornalistico": "deu uma versão falsa", "poetico": "afastou-se da verdade"}
+    },
+    {
+        "expressao": "passou desta para melhor",
+        "categoria": "Eufemismo / expressão idiomática",
+        "observacao": "É uma forma coloquial e suavizada de falar sobre a morte; em contextos informativos, a clareza pode ser necessária.",
+        "alternativas": {"academico": "faleceu", "objetivo": "morreu", "literario": "partiu", "jornalistico": "morreu", "poetico": "despediu-se da vida"}
+    },
+    {
+        "expressao": "encontra-se em situação delicada",
+        "categoria": "Eufemismo / vagueza",
+        "observacao": "Pode preservar a discrição, mas talvez não informe qual é a situação concreta.",
+        "alternativas": {"academico": "enfrenta circunstâncias adversas", "objetivo": "está em dificuldade", "literario": "atravessa um período difícil", "jornalistico": "passa por dificuldades", "poetico": "caminha por terreno instável"}
+    },
+    {
+        "expressao": "houve um pequeno equívoco",
+        "categoria": "Eufemismo / atenuação",
+        "observacao": "Pode minimizar um erro; verifique se a dimensão do problema está sendo representada com honestidade.",
+        "alternativas": {"academico": "ocorreu um erro", "objetivo": "houve um engano", "literario": "um erro alterou o curso dos fatos", "jornalistico": "foi identificado um erro", "poetico": "um desvio interrompeu o caminho"}
+    },
+    {
+        "expressao": "não é a melhor opção",
+        "categoria": "Eufemismo / atenuação",
+        "observacao": "Pode ser diplomática; se a avaliação exigir clareza, explique a limitação específica.",
+        "alternativas": {"academico": "apresenta limitações", "objetivo": "não é adequado", "literario": "não corresponde ao que se busca", "jornalistico": "não é recomendável", "poetico": "não conduz ao resultado esperado"}
+    },
+    {
+        "expressao": "deixar a desejar",
+        "categoria": "Eufemismo / avaliação indireta",
+        "observacao": "Expressão idiomática que pode ser vaga; indique o aspecto que não correspondeu à expectativa.",
+        "alternativas": {"academico": "apresentar desempenho insuficiente", "objetivo": "ficar abaixo do esperado", "literario": "não alcançar a expectativa", "jornalistico": "ter resultado insatisfatório", "poetico": "não atingir a medida esperada"}
+    },
+    {
+        "expressao": "mais ou menos",
+        "categoria": "Imprecisão / atenuador",
+        "observacao": "Pode indicar aproximação; quando a precisão importa, informe o grau ou a condição.",
+        "alternativas": {"academico": "aproximadamente", "objetivo": "quase", "literario": "em medida intermediária", "jornalistico": "cerca de", "poetico": "entre dois extremos"}
+    },
+    {
+        "expressao": "um pouco",
+        "categoria": "Atenuador (dependente do contexto)",
+        "observacao": "Pode ser adequado para indicar pequena intensidade, mas às vezes enfraquece uma afirmação sem necessidade.",
+        "alternativas": {"academico": "em pequena medida", "objetivo": "ligeiramente", "literario": "de leve", "jornalistico": "levemente", "poetico": "quase imperceptivelmente"}
+    },
+    {
+        "expressao": "de modo geral",
+        "categoria": "Generalização (dependente do contexto)",
+        "observacao": "É útil para delimitar uma síntese, mas não deve esconder exceções importantes.",
+        "alternativas": {"academico": "em linhas gerais", "objetivo": "no conjunto", "literario": "considerando o todo", "jornalistico": "em geral", "poetico": "olhando o conjunto"}
+    },
+    {
+        "expressao": "todo mundo sabe",
+        "categoria": "Generalização / apelo ao senso comum",
+        "observacao": "A expressão presume consenso sem apresentar evidências; identifique quem sustenta a afirmação.",
+        "alternativas": {"academico": "há amplo reconhecimento de que", "objetivo": "é amplamente conhecido que", "literario": "é uma percepção difundida", "jornalistico": "é amplamente reconhecido", "poetico": "a percepção comum sugere"}
+    },
+    {
+        "expressao": "é óbvio que",
+        "categoria": "Apelo à evidência / tom impositivo",
+        "observacao": "Pode desqualificar dúvidas legítimas; prefira apresentar a razão que sustenta a afirmação.",
+        "alternativas": {"academico": "os elementos indicam que", "objetivo": "isso mostra que", "literario": "torna-se evidente que", "jornalistico": "os dados apontam que", "poetico": "os sinais revelam que"}
+    },
+    {
+        "expressao": "com toda certeza",
+        "categoria": "Intensificador / expressão recorrente",
+        "observacao": "Pode reforçar uma convicção, mas em textos argumentativos a justificativa é mais importante que a ênfase.",
+        "alternativas": {"academico": "certamente", "objetivo": "sim", "literario": "com convicção", "jornalistico": "ao que indicam as evidências", "poetico": "sem vacilar"}
+    },
+    {
+        "expressao": "na minha opinião pessoal",
+        "categoria": "Redundância / marcação de opinião",
+        "observacao": "Minha opinião já indica que se trata de uma posição pessoal.",
+        "alternativas": {"academico": "considero que", "objetivo": "na minha opinião", "literario": "a meu ver", "jornalistico": "na avaliação apresentada", "poetico": "sob meu olhar"}
+    },
+    {
+        "expressao": "planejar com antecedência",
+        "categoria": "Possível redundância (dependente do contexto)",
+        "observacao": "Pode ser redundante em muitos casos, mas antecedência pode enfatizar o tempo de preparação.",
+        "alternativas": {"academico": "planejar previamente", "objetivo": "planejar", "literario": "preparar com cuidado", "jornalistico": "organizar antes", "poetico": "traçar o caminho antecipadamente"}
+    },
+    {
+        "expressao": "a meu ver",
+        "categoria": "Marcador de opinião (não necessariamente um vício)",
+        "observacao": "É legítimo para indicar perspectiva; a repetição excessiva pode tornar o texto monótono.",
+        "alternativas": {"academico": "sob essa perspectiva", "objetivo": "considero que", "literario": "aos meus olhos", "jornalistico": "na avaliação", "poetico": "sob meu olhar"}
+    },
+    {
+        "expressao": "eu acho que",
+        "categoria": "Marcador de opinião / informalidade",
+        "observacao": "É natural na fala; em textos argumentativos, pode ser substituído por uma formulação que explicite a posição e seus fundamentos.",
+        "alternativas": {"academico": "considero que", "objetivo": "entendo que", "literario": "parece-me que", "jornalistico": "a avaliação é que", "poetico": "sinto que"}
+    },
+    {
+        "expressao": "tipo",
+        "categoria": "Marcador conversacional (dependente do contexto)",
+        "observacao": "Pode introduzir uma comparação ou exemplo; em excesso, funciona como muleta na fala.",
+        "alternativas": {"academico": "como", "objetivo": "por exemplo", "literario": "à maneira de", "jornalistico": "a exemplo de", "poetico": "como se fosse"}
+    },
+    {
+        "expressao": "basicamente falando",
+        "categoria": "Muleta linguística / circunlóquio",
+        "observacao": "Frequentemente pode ser removida sem perda de sentido.",
+        "alternativas": {"academico": "em síntese", "objetivo": "", "literario": "em essência", "jornalistico": "em resumo", "poetico": "no essencial"}
+    },
+    {
+        "expressao": "no que tange a",
+        "categoria": "Formalismo / conectivo",
+        "observacao": "É legítimo, mas pode soar burocrático quando usado repetidamente.",
+        "alternativas": {"academico": "quanto a", "objetivo": "sobre", "literario": "no campo de", "jornalistico": "em relação a", "poetico": "no universo de"}
+    },
+    {
+        "expressao": "em consonância com",
+        "categoria": "Formalismo / expressão abstrata",
+        "observacao": "Pode ser precisa em textos técnicos; em outros contextos, uma relação mais direta melhora a leitura.",
+        "alternativas": {"academico": "de acordo com", "objetivo": "conforme", "literario": "em harmonia com", "jornalistico": "segundo", "poetico": "em sintonia com"}
+    },
+    {
+        "expressao": "faz-se necessário",
+        "categoria": "Formalismo / construção impessoal",
+        "observacao": "É aceitável em registro formal; pode ser simplificada para tornar a frase mais direta.",
+        "alternativas": {"academico": "é necessário", "objetivo": "é preciso", "literario": "torna-se indispensável", "jornalistico": "é preciso", "poetico": "o momento pede"}
+    },
+    {
+        "expressao": "no âmbito de",
+        "categoria": "Expressão formal (dependente do contexto)",
+        "observacao": "Pode delimitar corretamente uma área; evite quando uma preposição simples resolver a relação.",
+        "alternativas": {"academico": "na área de", "objetivo": "em", "literario": "no campo de", "jornalistico": "na esfera de", "poetico": "no território de"}
+    },
+    {
+        "expressao": "em face do exposto",
+        "categoria": "Fórmula burocrática / formalismo",
+        "observacao": "Pode ser adequada em documentos formais, mas costuma ser substituível por uma conclusão mais direta.",
+        "alternativas": {"academico": "considerando os argumentos apresentados", "objetivo": "por isso", "literario": "à luz do que foi apresentado", "jornalistico": "diante desses elementos", "poetico": "depois desse percurso"}
+    },
+    {
+        "expressao": "de forma bastante significativa",
+        "categoria": "Grandiloquência / vagueza",
+        "observacao": "A expressão pode ser reduzida ou substituída por uma descrição mensurável do efeito.",
+        "alternativas": {"academico": "significativamente", "objetivo": "muito", "literario": "de maneira marcante", "jornalistico": "em grande medida", "poetico": "com intensidade"}
+    },
+    {
+        "expressao": "um marco histórico",
+        "categoria": "Expressão enfática (dependente do contexto)",
+        "observacao": "Use quando houver relevância histórica demonstrável; em outros casos, prefira descrever a mudança concreta.",
+        "alternativas": {"academico": "um acontecimento de relevância histórica", "objetivo": "um momento importante", "literario": "um divisor de águas", "jornalistico": "um fato decisivo", "poetico": "uma página que muda a história"}
+    },
+    {
+        "expressao": "revolucionar completamente",
+        "categoria": "Intensificação / possível redundância",
+        "observacao": "Revolucionar já sugere mudança profunda; completamente pode ser desnecessário.",
+        "alternativas": {"academico": "transformar profundamente", "objetivo": "mudar radicalmente", "literario": "alterar por inteiro", "jornalistico": "provocar uma transformação", "poetico": "mudar a face de"}
+    },
+    {
+        "expressao": "totalmente diferente",
+        "categoria": "Intensificação (dependente do contexto)",
+        "observacao": "Pode ser correta, mas totalmente nem sempre acrescenta informação; especifique em que aspecto há diferença.",
+        "alternativas": {"academico": "distinto", "objetivo": "diferente", "literario": "de outra natureza", "jornalistico": "com características distintas", "poetico": "de outra forma"}
+    },
+    {
+        "expressao": "muito importante",
+        "categoria": "Adjetivação genérica",
+        "observacao": "Pode ser substituída por uma descrição do papel ou da consequência do elemento mencionado.",
+        "alternativas": {"academico": "relevante", "objetivo": "essencial", "literario": "decisivo", "jornalistico": "fundamental", "poetico": "central"}
+    },
+    {
+        "expressao": "coisa muito interessante",
+        "categoria": "Vagueza / adjetivação genérica",
+        "observacao": "Nomeie o aspecto que desperta interesse: novidade, utilidade, complexidade ou originalidade.",
+        "alternativas": {"academico": "fenômeno relevante", "objetivo": "aspecto interessante", "literario": "elemento instigante", "jornalistico": "fato que chama a atenção", "poetico": "um detalhe que desperta curiosidade"}
+    },
+    {
+        "expressao": "um grande desafio",
+        "categoria": "Expressão genérica (dependente do contexto)",
+        "observacao": "Pode ser adequada, mas ganha força quando o desafio é especificado.",
+        "alternativas": {"academico": "um problema complexo", "objetivo": "uma dificuldade", "literario": "uma prova exigente", "jornalistico": "um obstáculo relevante", "poetico": "uma montanha a atravessar"}
+    },
+    {
+        "expressao": "por assim dizer",
+        "categoria": "Marcador discursivo (dependente do contexto)",
+        "observacao": "Pode sinalizar uso aproximado ou figurado; se não houver essa função, pode ser removido.",
+        "alternativas": {"academico": "em sentido figurado", "objetivo": "", "literario": "por essa imagem", "jornalistico": "em outras palavras", "poetico": "como quem diz"}
+    },
+    {
+        "expressao": "digamos assim",
+        "categoria": "Marcador discursivo / atenuador",
+        "observacao": "Pode indicar aproximação ou cautela; em excesso, interrompe o ritmo da frase.",
+        "alternativas": {"academico": "em termos aproximados", "objetivo": "", "literario": "por assim dizer", "jornalistico": "em certa medida", "poetico": "se assim se pode dizer"}
+    },
+    {
+        "expressao": "de uma certa maneira",
+        "categoria": "Circunlóquio / imprecisão",
+        "observacao": "Pode ser reduzida a de certa maneira ou substituída por uma descrição mais precisa.",
+        "alternativas": {"academico": "sob determinado aspecto", "objetivo": "de certo modo", "literario": "por uma perspectiva", "jornalistico": "em certa medida", "poetico": "por um caminho"}
+    },
+    {
+        "expressao": "em algum momento",
+        "categoria": "Imprecisão temporal (dependente do contexto)",
+        "observacao": "Quando possível, indique quando o fato ocorreu ou deverá ocorrer.",
+        "alternativas": {"academico": "em ocasião posterior", "objetivo": "mais tarde", "literario": "em tempo oportuno", "jornalistico": "posteriormente", "poetico": "quando chegar a hora"}
+    },
+    {
+        "expressao": "coisa",
+        "categoria": "Vagueza lexical (dependente do contexto)",
+        "observacao": "A palavra é legítima, mas pode ocultar o referente; substitua-a pelo nome específico quando conhecido.",
+        "alternativas": {"academico": "elemento", "objetivo": "objeto", "literario": "aspecto", "jornalistico": "item", "poetico": "presença"}
+    },
+    {
+        "expressao": "negócio",
+        "categoria": "Vagueza lexical / informalidade",
+        "observacao": "Na fala é natural; em textos, pode ser substituído pelo nome exato do objeto, processo ou assunto.",
+        "alternativas": {"academico": "processo", "objetivo": "assunto", "literario": "questão", "jornalistico": "tema", "poetico": "matéria"}
+    },
+    {
+        "expressao": "tal coisa",
+        "categoria": "Vagueza / referência imprecisa",
+        "observacao": "A expressão depende de um referente claro; nomeie-o quando a compreensão exigir.",
+        "alternativas": {"academico": "esse elemento", "objetivo": "isso", "literario": "essa questão", "jornalistico": "esse aspecto", "poetico": "essa presença"}
+    },
+    {
+        "expressao": "e por aí vai",
+        "categoria": "Generalização / informalidade",
+        "observacao": "Pode encerrar uma enumeração informal; em textos analíticos, indique o que mais compõe o conjunto.",
+        "alternativas": {"academico": "entre outros exemplos", "objetivo": "e outros", "literario": "e tantos outros", "jornalistico": "entre diversos itens", "poetico": "e assim por diante"}
+    },
+    {
+        "expressao": "etc.",
+        "categoria": "Enumeração aberta (dependente do contexto)",
+        "observacao": "É uma abreviatura legítima, mas pode esconder exemplos importantes ou ser redundante após uma enumeração já aberta.",
+        "alternativas": {"academico": "entre outros elementos", "objetivo": "e outros", "literario": "e tantos mais", "jornalistico": "entre outros itens", "poetico": "e o que mais houver"}
+    },
+    {
+        "expressao": "de forma geral",
+        "categoria": "Generalização (dependente do contexto)",
+        "observacao": "Pode ser útil para apresentar uma tendência, desde que não transforme uma observação parcial em regra universal.",
+        "alternativas": {"academico": "em termos gerais", "objetivo": "em geral", "literario": "considerando o conjunto", "jornalistico": "de modo geral", "poetico": "no panorama amplo"}
+    },
+    {
+        "expressao": "sempre e nunca",
+        "categoria": "Generalização absoluta",
+        "observacao": "Termos absolutos podem exagerar a afirmação; verifique se há exceções.",
+        "alternativas": {"academico": "frequentemente e raramente", "objetivo": "muitas vezes e em poucas ocasiões", "literario": "em quase todos os momentos e em raras ocasiões", "jornalistico": "na maioria dos casos e excepcionalmente", "poetico": "quase sempre e quase nunca"}
+    },
+    {
+        "expressao": "todo e qualquer",
+        "categoria": "Intensificação / possível redundância",
+        "observacao": "Pode ter valor enfático ou jurídico; em textos comuns, muitas vezes basta todo ou qualquer.",
+        "alternativas": {"academico": "todos os", "objetivo": "qualquer", "literario": "cada", "jornalistico": "todos", "poetico": "cada um"}
+    },
+    {
+        "expressao": "em breve",
+        "categoria": "Imprecisão temporal (dependente do contexto)",
+        "observacao": "É adequada quando o prazo é deliberadamente indefinido; em comunicação prática, informe uma data ou intervalo.",
+        "alternativas": {"academico": "em curto prazo", "objetivo": "logo", "literario": "dentro de pouco tempo", "jornalistico": "nos próximos dias", "poetico": "antes que o tempo avance"}
+    },
+    {
+        "expressao": "mais cedo ou mais tarde",
+        "categoria": "Clichê / expressão temporal",
+        "observacao": "Pode ser mantida, mas uma indicação de probabilidade ou prazo pode ser mais informativa.",
+        "alternativas": {"academico": "em algum momento futuro", "objetivo": "eventualmente", "literario": "com o passar do tempo", "jornalistico": "em momento posterior", "poetico": "quando o tempo permitir"}
+    },
+    {
+        "expressao": "o futuro dirá",
+        "categoria": "Clichê / adiamento da conclusão",
+        "observacao": "Pode criar suspense, mas em textos analíticos é melhor indicar quais fatores determinarão o resultado.",
+        "alternativas": {"academico": "os resultados futuros permitirão avaliar", "objetivo": "ainda não é possível saber", "literario": "o tempo revelará", "jornalistico": "os próximos acontecimentos indicarão", "poetico": "o tempo dará sua resposta"}
+    },
+    {
+        "expressao": "é o que é",
+        "categoria": "Expressão vaga / fórmula de resignação",
+        "observacao": "Pode expressar aceitação, mas raramente acrescenta informação; esclareça o que se aceita ou constata.",
+        "alternativas": {"academico": "essa é a condição observada", "objetivo": "é essa a situação", "literario": "essa é a realidade", "jornalistico": "esse é o cenário", "poetico": "assim se apresenta o mundo"}
+    },
+    {
+        "expressao": "vamos estar realizando",
+        "categoria": "Perífrase verbal / excesso de palavras",
+        "observacao": "Em muitos contextos, uma forma verbal simples é mais direta.",
+        "alternativas": {"academico": "realizaremos", "objetivo": "vamos realizar", "literario": "levaremos a cabo", "jornalistico": "será realizado", "poetico": "daremos forma a"}
+    },
+    {
+        "expressao": "estar fazendo",
+        "categoria": "Perífrase verbal (dependente do contexto)",
+        "observacao": "A construção é correta quando indica ação em andamento; revise apenas quando a forma simples expressar melhor a ideia.",
+        "alternativas": {"academico": "realizar", "objetivo": "fazer", "literario": "executar", "jornalistico": "desenvolver", "poetico": "dar forma"}
+    },
+    {
+        "expressao": "dar continuidade",
+        "categoria": "Expressão burocrática (dependente do contexto)",
+        "observacao": "Pode ser substituída por continuar ou prosseguir, conforme a frase.",
+        "alternativas": {"academico": "prosseguir", "objetivo": "continuar", "literario": "seguir adiante", "jornalistico": "manter", "poetico": "não interromper o percurso"}
+    },
+    {
+        "expressao": "realizar uma análise",
+        "categoria": "Circunlóquio (dependente do contexto)",
+        "observacao": "Em muitos casos, analisar é mais direto; mantenha a forma nominal quando ela for necessária à estrutura da frase.",
+        "alternativas": {"academico": "analisar", "objetivo": "examinar", "literario": "investigar", "jornalistico": "avaliar", "poetico": "observar em profundidade"}
+    },
+    {
+        "expressao": "fazer uma reflexão",
+        "categoria": "Circunlóquio (dependente do contexto)",
+        "observacao": "O verbo refletir pode tornar a frase mais concisa.",
+        "alternativas": {"academico": "refletir", "objetivo": "pensar", "literario": "meditar", "jornalistico": "avaliar", "poetico": "deixar o pensamento percorrer"}
+    },
+    {
+        "expressao": "ter a capacidade de",
+        "categoria": "Circunlóquio (dependente do contexto)",
+        "observacao": "Quando possível, substitua pela ação expressa pelo verbo principal.",
+        "alternativas": {"academico": "ser capaz de", "objetivo": "poder", "literario": "conseguir", "jornalistico": "poder", "poetico": "ser apto a"}
+    },
+    {
+        "expressao": "na medida em que",
+        "categoria": "Conectivo (atenção ao sentido)",
+        "observacao": "É legítimo, mas pode ser usado de modo impreciso. Verifique se indica proporção ou causa.",
+        "alternativas": {"academico": "à medida que", "objetivo": "porque", "literario": "conforme", "jornalistico": "já que", "poetico": "conforme o caminho avança"}
+    },
+    {
+        "expressao": "com base no que foi dito",
+        "categoria": "Fórmula de retomada",
+        "observacao": "Pode ser substituída por uma referência mais específica ao argumento ou dado anterior.",
+        "alternativas": {"academico": "com base nos argumentos apresentados", "objetivo": "por isso", "literario": "a partir dessas ideias", "jornalistico": "diante dessas informações", "poetico": "a partir desse caminho"}
+    },
+    {
+        "expressao": "é válido mencionar",
+        "categoria": "Fórmula retórica recorrente",
+        "observacao": "Pode ser substituída por uma afirmação direta sobre o ponto que merece atenção.",
+        "alternativas": {"academico": "cabe mencionar", "objetivo": "vale lembrar", "literario": "merece ser lembrado", "jornalistico": "é importante registrar", "poetico": "merece vir à memória"}
+    },
+    {
+        "expressao": "por conta de",
+        "categoria": "Uso coloquial / relação causal",
+        "observacao": "É comum e muitas vezes adequado; em textos formais, devido a ou em razão de pode ser preferível.",
+        "alternativas": {"academico": "em razão de", "objetivo": "por causa de", "literario": "em virtude de", "jornalistico": "devido a", "poetico": "sob o efeito de"}
+    },
+    {
+        "expressao": "junto a",
+        "categoria": "Uso impreciso de preposição (dependente do contexto)",
+        "observacao": "Pode indicar proximidade ou associação; não deve substituir automaticamente em, perante ou com.",
+        "alternativas": {"academico": "perante", "objetivo": "com", "literario": "ao lado de", "jornalistico": "na instituição", "poetico": "próximo de"}
+    },
+    {
+        "expressao": "através de",
+        "categoria": "Uso preposicional (dependente do contexto)",
+        "observacao": "É adequado para indicar atravessamento; para meio ou instrumento, por meio de pode ser mais preciso.",
+        "alternativas": {"academico": "por meio de", "objetivo": "com", "literario": "mediante", "jornalistico": "por intermédio de", "poetico": "pelo caminho de"}
+    },
+    {
+        "expressao": "o mesmo",
+        "categoria": "Referência vaga / uso burocrático",
+        "observacao": "Como pronome de retomada, pode deixar a frase pesada ou ambígua; retome o substantivo ou use um pronome adequado.",
+        "alternativas": {"academico": "esse elemento", "objetivo": "ele", "literario": "tal elemento", "jornalistico": "o objeto mencionado", "poetico": "essa presença"}
+    },
+    {
+        "expressao": "de forma que",
+        "categoria": "Conectivo (dependente do contexto)",
+        "observacao": "Pode indicar consequência ou finalidade; escolha um conectivo que deixe a relação lógica explícita.",
+        "alternativas": {"academico": "de modo que", "objetivo": "assim", "literario": "de maneira que", "jornalistico": "com isso", "poetico": "e então"}
+    },
+    {
+        "expressao": "ou seja",
+        "categoria": "Marcador explicativo (dependente do contexto)",
+        "observacao": "É útil para reformular; em excesso, pode repetir explicações sem acrescentar precisão.",
+        "alternativas": {"academico": "isto é", "objetivo": "em outras palavras", "literario": "dito de outro modo", "jornalistico": "em resumo", "poetico": "em outra linguagem"}
+    },
+    {
+        "expressao": "quer dizer",
+        "categoria": "Marcador explicativo (dependente do contexto)",
+        "observacao": "Pode introduzir uma explicação ou correção; em excesso, funciona como muleta discursiva.",
+        "alternativas": {"academico": "isto significa que", "objetivo": "isto é", "literario": "em outras palavras", "jornalistico": "na prática", "poetico": "em outra linguagem"}
+    },
+    {
+        "expressao": "por assim dizer",
+        "categoria": "Marcador discursivo (dependente do contexto)",
+        "observacao": "Pode indicar sentido figurado ou aproximação; mantenha quando essa nuance for necessária.",
+        "alternativas": {"academico": "em sentido figurado", "objetivo": "", "literario": "metaforicamente", "jornalistico": "em termos aproximados", "poetico": "como imagem"}
+    },
+    {
+        "expressao": "de fato",
+        "categoria": "Marcador de confirmação (não necessariamente um vício)",
+        "observacao": "É uma expressão legítima; observe apenas se a repetição é excessiva ou se a afirmação exige comprovação.",
+        "alternativas": {"academico": "efetivamente", "objetivo": "sim", "literario": "na realidade", "jornalistico": "com efeito", "poetico": "na verdade mais funda"}
+    },
+    {
+        "expressao": "certamente",
+        "categoria": "Marcador de certeza (dependente do contexto)",
+        "observacao": "Pode expressar convicção; em textos analíticos, evite certeza maior do que as evidências permitem.",
+        "alternativas": {"academico": "ao que indicam os dados", "objetivo": "provavelmente", "literario": "sem dúvida", "jornalistico": "segundo as evidências", "poetico": "com firme convicção"}
+    },
+    {
+        "expressao": "obviamente",
+        "categoria": "Marcador de evidência / tom impositivo",
+        "observacao": "Pode sugerir que uma ideia não admite questionamento; explique o fundamento em vez de presumir obviedade.",
+        "alternativas": {"academico": "como demonstram os dados", "objetivo": "claramente", "literario": "à primeira vista", "jornalistico": "os fatos indicam", "poetico": "os sinais deixam ver"}
+    },
+    {
+        "expressao": "sem dúvida",
+        "categoria": "Marcador de certeza (dependente do contexto)",
+        "observacao": "Pode ser adequado, mas não substitui a apresentação de evidências em uma argumentação.",
+        "alternativas": {"academico": "certamente", "objetivo": "com certeza", "literario": "sem hesitação", "jornalistico": "segundo as evidências", "poetico": "sem vacilar"}
+    },
+    {
+        "expressao": "na realidade",
+        "categoria": "Marcador de correção / contraste (dependente do contexto)",
+        "observacao": "É útil para corrigir uma impressão ou estabelecer contraste; evite usá-la sem essa função.",
+        "alternativas": {"academico": "de fato", "objetivo": "na prática", "literario": "em essência", "jornalistico": "na prática", "poetico": "no fundo"}
+    },
+    {
+        "expressao": "em outras palavras",
+        "categoria": "Marcador explicativo (dependente do contexto)",
+        "observacao": "É útil para reformular; a explicação seguinte deve acrescentar clareza, não apenas repetir a frase.",
+        "alternativas": {"academico": "isto é", "objetivo": "ou seja", "literario": "dito de outro modo", "jornalistico": "em resumo", "poetico": "sob outra forma"}
+    },
+    {
+        "expressao": "é importante frisar",
+        "categoria": "Fórmula retórica / intensificação",
+        "observacao": "Pode ser usada para dar ênfase, mas o argumento deve sustentar a importância do ponto.",
+        "alternativas": {"academico": "convém enfatizar", "objetivo": "é importante lembrar", "literario": "merece ser sublinhado", "jornalistico": "cabe enfatizar", "poetico": "é preciso trazer à luz"}
+    },
+    {
+        "expressao": "de maneira extremamente importante",
+        "categoria": "Grandiloquência / construção pouco natural",
+        "observacao": "A combinação de maneira e extremamente pode produzir uma formulação pesada; prefira nomear a relevância.",
+        "alternativas": {"academico": "de modo relevante", "objetivo": "de forma decisiva", "literario": "com importância singular", "jornalistico": "de forma significativa", "poetico": "com peso decisivo"}
+    },
+    {
+        "expressao": "um dos mais importantes",
+        "categoria": "Avaliação genérica (dependente do contexto)",
+        "observacao": "A afirmação ganha força quando explicita o critério de importância ou a contribuição específica.",
+        "alternativas": {"academico": "um elemento central", "objetivo": "um dos principais", "literario": "uma figura decisiva", "jornalistico": "um dos destaques", "poetico": "uma presença central"}
+    },
+    {
+        "expressao": "muito significativo",
+        "categoria": "Adjetivação genérica",
+        "observacao": "Explique se o significado é estatístico, simbólico, pessoal ou prático.",
+        "alternativas": {"academico": "relevante", "objetivo": "expressivo", "literario": "marcante", "jornalistico": "expressivo", "poetico": "carregado de sentido"}
+    },
+    {
+        "expressao": "de grande valia",
+        "categoria": "Formalismo / expressão desgastada",
+        "observacao": "Pode ser substituída por útil, relevante ou valioso, conforme o referente.",
+        "alternativas": {"academico": "relevante", "objetivo": "útil", "literario": "precioso", "jornalistico": "importante", "poetico": "de valor singular"}
+    },
+    {
+        "expressao": "em plena totalidade",
+        "categoria": "Pleonasmo / construção redundante",
+        "observacao": "Totalidade já indica o conjunto integral; a combinação tende a ser redundante.",
+        "alternativas": {"academico": "em sua totalidade", "objetivo": "por inteiro", "literario": "integralmente", "jornalistico": "na íntegra", "poetico": "por completo"}
+    },
+    {
+        "expressao": "de forma unânime por todos",
+        "categoria": "Pleonasmo / redundância",
+        "observacao": "Unânime já significa que todos concordam; a construção pode ser reduzida.",
+        "alternativas": {"academico": "unanimemente", "objetivo": "por unanimidade", "literario": "em concordância plena", "jornalistico": "com aprovação unânime", "poetico": "em uma só voz"}
+    },
+    {
+        "expressao": "há consenso entre todos",
+        "categoria": "Possível redundância / generalização",
+        "observacao": "Consenso já indica acordo; entre todos pode ser necessário apenas se o grupo estiver delimitado.",
+        "alternativas": {"academico": "há consenso", "objetivo": "todos concordam", "literario": "formou-se um acordo", "jornalistico": "houve consenso entre os participantes", "poetico": "as vozes chegaram ao acordo"}
+    },
+    {
+        "expressao": "subir os preços para cima",
+        "categoria": "Pleonasmo / redundância",
+        "observacao": "O verbo subir já indica aumento; a expressão para cima é desnecessária.",
+        "alternativas": {"academico": "elevar os preços", "objetivo": "aumentar os preços", "literario": "tornar os preços mais altos", "jornalistico": "os preços subiram", "poetico": "os preços ganharam altura"}
+    },
+    {
+        "expressao": "adiar para depois",
+        "categoria": "Pleonasmo / redundância (dependente do contexto)",
+        "observacao": "Adiar já indica transferir para um momento posterior; depois pode ser dispensável.",
+        "alternativas": {"academico": "adiar", "objetivo": "deixar para outro momento", "literario": "postergar", "jornalistico": "transferir a data", "poetico": "deixar para outro tempo"}
+    },
+    {
+        "expressao": "conclusão final",
+        "categoria": "Possível redundância",
+        "observacao": "Conclusão costuma indicar encerramento; final pode ser dispensável, embora possa haver usos específicos.",
+        "alternativas": {"academico": "conclusão", "objetivo": "resultado", "literario": "desfecho", "jornalistico": "conclusão", "poetico": "última palavra"}
+    },
+    {
+        "expressao": "principal protagonista",
+        "categoria": "Pleonasmo / redundância",
+        "observacao": "Protagonista já designa a figura central; principal pode ser dispensável.",
+        "alternativas": {"academico": "protagonista", "objetivo": "personagem central", "literario": "figura central", "jornalistico": "personagem principal", "poetico": "centro da narrativa"}
+    },
+    {
+        "expressao": "surpresa totalmente inesperada",
+        "categoria": "Pleonasmo / intensificação",
+        "observacao": "Surpresa já envolve imprevisibilidade; os intensificadores podem ser desnecessários.",
+        "alternativas": {"academico": "surpresa", "objetivo": "fato inesperado", "literario": "acontecimento imprevisto", "jornalistico": "surpresa", "poetico": "o inesperado"}
+    },
+    {
+        "expressao": "há anos atrás",
+        "categoria": "Pleonasmo / redundância",
+        "observacao": "Na indicação de tempo decorrido, use há anos; com atrás, prefira anos atrás.",
+        "alternativas": {"academico": "há anos", "objetivo": "anos atrás", "literario": "muitos anos antes", "jornalistico": "há vários anos", "poetico": "em tempos distantes"}
+    },
+    {
+        "expressao": "entrar dentro",
+        "categoria": "Pleonasmo / redundância (em sentido literal)",
+        "observacao": "Em sentido literal, entrar já indica movimento para o interior.",
+        "alternativas": {"academico": "entrar", "objetivo": "entrar", "literario": "adentrar", "jornalistico": "ingressar", "poetico": "atravessar o limiar"}
+    },
+    {
+        "expressao": "sair fora",
+        "categoria": "Pleonasmo / redundância (em sentido literal)",
+        "observacao": "Em sentido literal, sair já indica movimento para o exterior.",
+        "alternativas": {"academico": "sair", "objetivo": "sair", "literario": "retirar-se", "jornalistico": "deixar o local", "poetico": "ganhar o exterior"}
     }
-  },
-  {
-    "expressao": "dar o pontapé inicial",
-    "categoria": "Clichê",
-    "observacao": "Imagem muito recorrente; pode ser trocada por um verbo mais preciso.",
-    "alternativas": {
-      "academico": "iniciar",
-      "objetivo": "começar",
-      "literario": "abrir caminho",
-      "jornalistico": "iniciar os trabalhos",
-      "poetico": "desencadear o primeiro movimento"
-    }
-  },
-  {
-    "expressao": "é de suma importância",
-    "categoria": "Grandiloquência / excesso formal",
-    "observacao": "Pode soar enfático ou cerimonioso quando a situação pede simplicidade.",
-    "alternativas": {
-      "academico": "é fundamental",
-      "objetivo": "é importante",
-      "literario": "assume especial relevância",
-      "jornalistico": "é decisivo",
-      "poetico": "ocupa lugar central"
-    }
-  },
-  {
-    "expressao": "na verdade",
-    "categoria": "Muleta linguística (dependente do contexto)",
-    "observacao": "Nem sempre é um vício; verifique se a expressão acrescenta contraste ou correção.",
-    "alternativas": {
-      "academico": "de fato",
-      "objetivo": "",
-      "literario": "em essência",
-      "jornalistico": "de fato",
-      "poetico": "no fundo"
-    }
-  },
-  {
-    "expressao": "subir para cima",
-    "categoria": "Pleonasmo vicioso (em sentido literal)",
-    "observacao": "A redundância pode ser eliminada quando não houver intenção expressiva.",
-    "alternativas": {
-      "academico": "subir",
-      "objetivo": "subir",
-      "literario": "ascender",
-      "jornalistico": "subir",
-      "poetico": "elevar-se"
-    }
-  },
-  {
-    "expressao": "hoje em dia",
-    "categoria": "Expressão genérica (dependente do contexto)",
-    "observacao": "Pode ser mantida; às vezes uma referência temporal mais precisa melhora a frase.",
-    "alternativas": {
-      "academico": "na contemporaneidade",
-      "objetivo": "atualmente",
-      "literario": "nestes tempos",
-      "jornalistico": "atualmente",
-      "poetico": "no tempo presente"
-    }
-  },
-  {
-    "expressao": "muito bom",
-    "categoria": "Adjetivação genérica",
-    "observacao": "Considere nomear a qualidade específica: eficiente, útil, consistente, agradável etc.",
-    "alternativas": {
-      "academico": "consistente",
-      "objetivo": "positivo",
-      "literario": "marcante",
-      "jornalistico": "bem-sucedido",
-      "poetico": "luminoso"
-    }
-  }
 ]
